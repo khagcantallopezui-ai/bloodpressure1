@@ -1,0 +1,86 @@
+<!Doctype html>
+<html>
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blood Pressure App</title>
+    
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#4CAF50">
+
+<link rel="apple-touch-icon" href="icons/icon-192x192.png">
+<meta name="apple-mobile-web-app-status-bar-style" content="#ffc0cb">
+<meta name="theme-color" content="#ffc0cb">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+
+    <style>
+        body {
+            background-color: rgb(93, 194, 228);
+            margin: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        #taskInput {
+            padding: 8px 12px;
+            border: 1px solid #145670;
+           border-radius: 4px;
+          width: 300px;
+            max-width: 100%;
+            box-sizing: border-box;
+        }
+
+        button {
+            padding: 8px 16px;
+            margin-left: 8px;
+            background-color: #ffffff;
+            border: 1px solid #4fd88d;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        button:hover {
+            background-color: rgb(46, 46, 209);
+       }
+
+        #taskList {
+            list-style-type: none;
+            padding-left: 0;
+            margin-top: 15px;
+        }
+
+        #taskList li {
+            margin: 8px 0;
+            padding: 10px 12px;
+            background-color: #fff;
+            border-radius: 4px;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        #taskList li:hover {
+            background-color: #f9f9f9;
+        }
+    </style>
+    </head>
+    <center>
+  <body>
+    
+    <h1>MINI BLOOD PRESSURE</h1>
+    <input type="text" id="patient" placeholder="Enter Patient Name"><br>
+    <input type="text" id="doctor" placeholder="Enter Doctor Name"><br>
+    <input type="number" id="value" placeholder="Enter Value"><br>
+<button onclick="checkBP()">Check</button>
+
+<div id="result"></div>
+
+
+
+<script src="app.js"></script>
+
+</body></center>
+</html>
